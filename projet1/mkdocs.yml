@@ -1,0 +1,5 @@
+site_name: My Docs
+nav : 
+  - Acceuil: index.md
+  - Annalyse immeuble: immeuble.md
+  - Analyse du code: code.md
